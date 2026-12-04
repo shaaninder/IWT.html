@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chai Corner Cafe</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Georgia, serif; line-height: 1.6; background: #fff8ee; color: #3b2a1a; }
+    .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+
+    header { background: #6b3e1d; color: #fff; text-align: center; padding: 14px 0; position: sticky; top: 0; }
+    header h1 { margin: 0 0 4px; font-size: 1.5rem; }
+    nav a { color: #ffd9a0; text-decoration: none; margin: 0 10px; }
+
+    .hero { text-align: center; padding: 70px 20px; background: #f1dcc0; }
+    .hero h2 { font-size: clamp(1.8rem, 6vw, 2.8rem); margin: 0 0 8px; }
+
+    section { padding: 40px 0; scroll-margin-top: 80px; }
+    h2 { color: #6b3e1d; }
+    .item { display: flex; justify-content: space-between; border-bottom: 1px dotted #b79b78; padding: 8px 0; }
+    .item b { color: #6b3e1d; }
+    footer { background: #6b3e1d; color: #fff; text-align: center; padding: 15px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chai Corner Cafe</h1>
+    <nav><a href="#home">Home</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h2>Fresh chai, warm snacks</h2>
+    <p>Open every day, 8 AM to 9 PM</p>
+  </div>
+
+  <section id="menu"><div class="container">
+    <h2>Menu</h2>
+    <div class="item"><span>Masala Chai</span><b>Rs. 30</b></div>
+    <div class="item"><span>Cold Coffee</span><b>Rs. 80</b></div>
+    <div class="item"><span>Veg Sandwich</span><b>Rs. 60</b></div>
+    <div class="item"><span>Samosa (2 pcs)</span><b>Rs. 30</b></div>
+    <div class="item"><span>Brownie</span><b>Rs. 90</b></div>
+  </div></section>
+
+  <section id="visit"><div class="container">
+    <h2>Visit us</h2>
+    <p>Main Market Road. Phone: +91 00000 00000</p>
+  </div></section>
+
+  <footer>&copy; 2026 Chai Corner Cafe</footer>
+</body>
+</html>
