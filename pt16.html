@@ -1,0 +1,77 @@
+<html>
+<head>
+    <title>CSS Animation</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        .card {
+            background-color: white;
+            width: 200px;
+            padding: 20px;
+            margin: 50px auto;
+            transition: 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: rotate(5deg);
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            margin: 30px auto;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-50px);
+            }
+
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Animation Example</h1>
+
+    <div class="card">
+        <h2>Product Card</h2>
+        <p>Smart Watch</p>
+        <p>Price: Rs. 1999</p>
+        <button>Buy Now</button>
+    </div>
+
+    <h2>Keyframe Animation</h2>
+
+    <div class="box"></div>
+
+</body>
+</html>

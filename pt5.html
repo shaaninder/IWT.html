@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Portal</title>
+</head>
+<body>
+<h2>New Student Registration</h2>
+<form action="/submit_registration" method="POST">
+<label for="fname">First Name:</label>
+<input type="text" id="fname" name="firstname"><br><br>
+<label for="pwd">Portal Password:</label>
+<input type="password" id="pwd" name="password"><br><br>
+<label>Gender:</label>
+<input type="radio" id="male" name="gender" value="Male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label><br><br>
+<label>Extracurricular Interests:</label><br>
+<input type="checkbox" id="sports" name="interest" value="Sports">
+<label for="sports">Sports</label><br>
+<input type="checkbox" id="music" name="interest" value="Music">
+<label for="music">Music</label><br>
+<input type="checkbox" id="coding" name="interest" value="Coding">
+<label for="coding">Coding Club</label><br><br>
+<label for="branch">Select Branch:</label>
+<select id="branch" name="branch">
+<option value="cse">Computer Science Engineering</option>
+<option value="ece">Electronics and Communication</option>
+<option value="me">Mechanical Engineering</option>
+</select><br><br>
+<label for="address">Permanent Address:</label><br>
+<textarea id="address" name="address" rows="5" cols="40" placeholder="Enter
+your full address here..."></textarea><br><br>
+<button type="submit">Register Student</button>
+<button type="reset">Clear Form</button>
+</form>
+</body>
+</html>

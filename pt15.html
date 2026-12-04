@@ -1,0 +1,74 @@
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        button {
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        p:hover {
+            color: red;
+        }
+
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Webpage</h1>
+
+    <div class="box">
+
+        <h2>Welcome</h2>
+
+        <p>This is a simple webpage.</p>
+
+        <p>CSS is used to style HTML elements.</p>
+
+        <button>Click Here</button>
+
+        <p>
+            <a href="#">Visit Website</a>
+        </p>
+
+    </div>
+
+</body>
+</html>

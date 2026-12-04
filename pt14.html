@@ -1,0 +1,101 @@
+<html>
+<head>
+    <title>News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        nav {
+            background-color: gray;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+        }
+
+        .news {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 2%;
+        }
+
+        .box {
+            background-color: white;
+            padding: 15px;
+            width: 28%;
+        }
+
+        h2 {
+            color: navy;
+        }
+
+        @media (max-width: 768px) {
+            .box {
+                width: 40%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .box {
+                width: 100%;
+            }
+
+            nav a {
+                display: block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Latest News and Updates</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">India</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="news">
+
+        <div class="box">
+            <h2>Education News</h2>
+            <p>New education updates for students.</p>
+        </div>
+
+        <div class="box">
+            <h2>Sports News</h2>
+            <p>Latest updates from the world of sports.</p>
+        </div>
+
+        <div class="box">
+            <h2>Technology News</h2>
+            <p>New technology and gadgets updates.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
