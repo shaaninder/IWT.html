@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara University</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f2f2f2;
+    }
+
+    header {
+      background-color: navy;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    nav {
+      background-color: #444444;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      display: inline-block;
+      padding: 10px 20px;
+    }
+
+    nav a:hover {
+      background-color: navy;
+    }
+
+    .container {
+      width: 80%;
+      margin: 20px auto;
+      background-color: white;
+      padding: 15px;
+    }
+
+    h2 {
+      color: navy;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: left;
+    }
+
+    input, textarea {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 5px;
+    }
+
+    footer {
+      background-color: navy;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Chitkara University</h1>
+    <p>Rajpura, Punjab</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container" id="home">
+    <h2>Welcome</h2>
+    <p>Chitkara University is a private university in Rajpura, Punjab. It started in 2010 and has a NAAC A+ grade.</p>
+  </div>
+
+  <div class="container" id="about">
+    <h2>About Us</h2>
+    <p>The university has a library, computer labs and a 70 acre campus.</p>
+  </div>
+
+  <div class="container" id="courses">
+    <h2>Courses</h2>
+    <table>
+      <tr>
+        <th>Course</th>
+        <th>Level</th>
+      </tr>
+      <tr>
+        <td>B.Tech</td>
+        <td>Undergraduate</td>
+      </tr>
+      <tr>
+        <td>BBA</td>
+        <td>Undergraduate</td>
+      </tr>
+      <tr>
+        <td>MBA</td>
+        <td>Postgraduate</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="container" id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name">
+
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="3"></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>Student project page</p>
+  </footer>
+
+</body>
+</html>
